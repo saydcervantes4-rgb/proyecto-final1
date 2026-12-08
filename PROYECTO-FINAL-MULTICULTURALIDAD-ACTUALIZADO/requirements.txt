@@ -1,0 +1,10 @@
+streamlit==1.65.0
+groq==1.7.0
+scikit-learn==1.9.1
+pandas==3.0.6
+joblib==1.6.0
+numpy
+scipy
+altair==6.3.0
+httpx[socks]==0.28.1
+reportlab==5.0.1

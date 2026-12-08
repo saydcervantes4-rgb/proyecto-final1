@@ -1,0 +1,68 @@
+k,lengua,familia,perfil,prob_disminuye,pred_disminuye
+nahuatl,Náhuatl,yuto-nahua,Perfil 3 · Intermedia,0.5093029821319168,1
+maya,Maya,maya,Perfil 2 · Envejecida,0.7268801555051005,1
+tseltal,Tseltal,maya,Perfil 4 · Joven y numerosa,0.09367211369764425,0
+tsotsil,Tsotsil,maya,Perfil 4 · Joven y numerosa,0.10576036119943873,0
+mixteco,Mixteco,oto-mangue,Perfil 4 · Joven y numerosa,0.2913953126970549,0
+zapoteco,Zapoteco,oto-mangue,Perfil 2 · Envejecida,0.6002160627383161,1
+otomi,Otomí,oto-mangue,Perfil 2 · Envejecida,0.7311741358541619,1
+totonaco,Totonaco,totonaco-tepehua ,Perfil 3 · Intermedia,0.5115035856778107,1
+chol,Ch'ol,maya,Perfil 4 · Joven y numerosa,0.11547646935830509,0
+mazateco,Mazateco,oto-mangue,Perfil 3 · Intermedia,0.25292694473857746,0
+huasteco,Huasteco,maya,Perfil 2 · Envejecida,0.5382009995193039,1
+mazahua,Mazahua,oto-mangue,Perfil 1 · Muy envejecida,0.7082671120951896,1
+tlapaneco,Tlapaneco,oto-mangue,Perfil 4 · Joven y numerosa,0.07421037436043294,0
+chinanteco,Chinanteco,oto-mangue,Perfil 2 · Envejecida,0.5768612318087163,1
+tarasco,Tarasco,PꞋurhepecha,Perfil 3 · Intermedia,0.4146752959397796,0
+mixe,Mixe,mixe-zoque,Perfil 3 · Intermedia,0.3502990587943678,0
+tarahumara,Tarahumara,yuto-nahua,Perfil 4 · Joven y numerosa,0.24062001792297752,0
+zoque,Zoque,mixe-zoque,Perfil 3 · Intermedia,0.27159239468250995,0
+tojolabal,Tojolabal,maya,Perfil 4 · Joven y numerosa,0.12260644103304437,0
+chontaldetabasco,Chontal de Tabasco,maya,Perfil 2 · Envejecida,0.5614108622277622,1
+huichol,Huichol,yuto-nahua,Perfil 4 · Joven y numerosa,0.13945143109032093,0
+amuzgo,Amuzgo,oto-mangue,Perfil 4 · Joven y numerosa,0.05925659180614673,0
+chatino,Chatino,oto-mangue,Perfil 4 · Joven y numerosa,0.15166807049117825,0
+tepehuanodelsur,Tepehuano del sur,yuto-nahua,Perfil 4 · Joven y numerosa,0.09275474215527156,0
+mayo,Mayo,yuto-nahua,Perfil 2 · Envejecida,0.6940828070298999,1
+popolucadelasierra,Popoluca de la sierra,mixe-zoque,Perfil 3 · Intermedia,0.22541774832063263,0
+cora,Cora,yuto-nahua,Perfil 4 · Joven y numerosa,0.13135667043067112,0
+triqui,Triqui,oto-mangue,Perfil 3 · Intermedia,0.2317694091282973,0
+yaqui,Yaqui,yuto-nahua,Perfil 2 · Envejecida,0.44879470140382843,0
+huave,Huave,Huave,Perfil 3 · Intermedia,0.28752572454518477,0
+popoloca,Popoloca,oto-mangue,Perfil 3 · Intermedia,0.4076252551522881,0
+cuicateco,Cuicateco,oto-mangue,Perfil 2 · Envejecida,0.5996216446296827,1
+pame,Pame,oto-mangue,Perfil 3 · Intermedia,0.13569965978879778,0
+mam,Mam,maya,Perfil 1 · Muy envejecida,0.5948386625807423,1
+qanjobal,Q’anjob’al,maya,Perfil 3 · Intermedia,0.3608300849585132,0
+tepehuanodelnorte,Tepehuano del norte,yuto-nahua,Perfil 4 · Joven y numerosa,0.4107311516228595,0
+tepehua,Tepehua,totonaco-tepehua ,Perfil 2 · Envejecida,0.7315396493124615,1
+chontaldeoaxaca,Chontal de Oaxaca,Chontal de Oaxaca,Perfil 2 · Envejecida,0.6646130194043913,1
+sayulteco,Sayulteco,mixe-zoque,Perfil 1 · Muy envejecida,0.6214357191183235,1
+chuj,Chuj,maya,Perfil 3 · Intermedia,0.27078533623583156,0
+akateko,Akateko,maya,Perfil 3 · Intermedia,0.3781497769796858,0
+chichimecojonaz,Chichimeco jonaz,oto-mangue,Perfil 3 · Intermedia,0.3802740077189714,0
+tlahuica,Tlahuica,oto-mangue,Perfil 2 · Envejecida,0.4253741967847864,0
+guarijio,Guarijío,yuto-nahua,Perfil 3 · Intermedia,0.3564848863725798,0
+qeqchi,Q’eqchi’,maya,Perfil 3 · Intermedia,0.5187420389205425,1
+matlatzinca,Matlatzinca,oto-mangue,Perfil 2 · Envejecida,0.5581306353760466,1
+pima,Pima,yuto-nahua,Perfil 3 · Intermedia,0.43868907892575626,0
+chocholteco,Chocholteco,oto-mangue,Perfil 2 · Envejecida,0.7707436565758632,1
+lacandon,Lacandón,maya,Perfil 4 · Joven y numerosa,0.1589461284108791,0
+seri,Seri,Seri,Perfil 2 · Envejecida,0.31910265262564774,0
+kiche,K’iche’,maya,Perfil 3 · Intermedia,0.4255864067411349,0
+kumiai,Kumiai,cochimí-yumana,Perfil 2 · Envejecida,0.5503768451147754,1
+jakalteko,Jakalteko,maya,Perfil 1 · Muy envejecida,0.538428377806959,1
+texistepequeno,Texistepequeño,mixe-zoque,Perfil 1 · Muy envejecida,0.47481057313402325,0
+paipai,Paipai,cochimí-yumana,Perfil 2 · Envejecida,0.6386273243617845,1
+papago,Pápago,yuto-nahua,Perfil 2 · Envejecida,0.7728801633010098,1
+ixcateco,Ixcateco,oto-mangue,Perfil 1 · Muy envejecida,0.6531023436489451,1
+cucapa,Cucapá,cochimí-yumana,Perfil 2 · Envejecida,0.5334460608819572,1
+kaqchikel,Kaqchikel,maya,Perfil 2 · Envejecida,0.658864126317847,1
+qatok,Qato’k,maya,Perfil 1 · Muy envejecida,0.5428620346174805,1
+ixil,Ixil,maya,Perfil 1 · Muy envejecida,0.5595659044753466,1
+teko,Teko,maya,Perfil 2 · Envejecida,0.5857672028751196,1
+oluteco,Oluteco,mixe-zoque,Perfil 1 · Muy envejecida,0.49313949262946155,0
+kiliwa,Kiliwa,cochimí-yumana,Perfil 2 · Envejecida,0.544554071085034,1
+ayapaneco,Ayapaneco,mixe-zoque,Perfil 2 · Envejecida,0.5080483335538546,1
+kickapoo,Kickapoo,álgica,Perfil 2 · Envejecida,0.668785335704435,1
+awakateko,Awakateko,maya,Perfil 1 · Muy envejecida,0.594032734760983,1

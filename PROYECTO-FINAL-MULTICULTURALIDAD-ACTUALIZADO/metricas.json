@@ -1,0 +1,94 @@
+{
+  "lenguas": 67,
+  "disminuyen": 26,
+  "no_disminuyen": 41,
+  "validacion": "validación cruzada estratificada de 5 pliegues repetida 20 veces",
+  "random_forest": {
+    "accuracy": 0.5978021978021978,
+    "accuracy_ds": 0.11051470845516156,
+    "accuracy_balanceada": 0.5890555555555556,
+    "f1_macro": 0.5722447101831776,
+    "auc": 0.6407777777777777
+  },
+  "regresion_logistica": {
+    "accuracy": 0.6308241758241757,
+    "accuracy_ds": 0.11222975027055691,
+    "accuracy_balanceada": 0.6409722222222223,
+    "f1_macro": 0.616553888491969,
+    "auc": 0.6832222222222222
+  },
+  "accuracy_mayoritaria": 0.6119402985074627,
+  "aciertos_oof": 41,
+  "matriz": [
+    [
+      25,
+      16
+    ],
+    [
+      10,
+      16
+    ]
+  ],
+  "importancias": {
+    "pct_ninos": 0.1922489467118886,
+    "pct_sin_espanol": 0.18329632151940906,
+    "pct_mayores": 0.1496264589692258,
+    "conc_entidad_top": 0.1386098583032832,
+    "log_pob_2015": 0.09842455021740046,
+    "pct_no_alfabetas": 0.08982396791106191,
+    "pct_sin_escolaridad": 0.08076341796168005,
+    "n_entidades": 0.06720647840605089
+  },
+  "perfiles": [
+    {
+      "perfil": "Perfil 1 · Muy envejecida",
+      "lenguas": 10,
+      "disminuyen": 5,
+      "pct_disminuyen": 50.0,
+      "mediana_hablantes_2020": 281.5,
+      "pct_ninos": 3.1,
+      "pct_mayores": 31.4,
+      "pct_sin_espanol": 0.9
+    },
+    {
+      "perfil": "Perfil 2 · Envejecida",
+      "lenguas": 24,
+      "disminuyen": 13,
+      "pct_disminuyen": 54.2,
+      "mediana_hablantes_2020": 1741.5,
+      "pct_ninos": 10.3,
+      "pct_mayores": 23.8,
+      "pct_sin_espanol": 0.7
+    },
+    {
+      "perfil": "Perfil 3 · Intermedia",
+      "lenguas": 19,
+      "disminuyen": 7,
+      "pct_disminuyen": 36.8,
+      "mediana_hablantes_2020": 17274.0,
+      "pct_ninos": 20.4,
+      "pct_mayores": 14.6,
+      "pct_sin_espanol": 5.1
+    },
+    {
+      "perfil": "Perfil 4 · Joven y numerosa",
+      "lenguas": 14,
+      "disminuyen": 1,
+      "pct_disminuyen": 7.1,
+      "mediana_hablantes_2020": 63608.0,
+      "pct_ninos": 27.8,
+      "pct_mayores": 8.8,
+      "pct_sin_espanol": 15.8
+    }
+  ],
+  "medianas": {
+    "pct_ninos": 16.336576989124215,
+    "pct_mayores": 16.452471923121454,
+    "pct_sin_espanol": 2.957266721717589,
+    "pct_no_alfabetas": 21.508248232521602,
+    "pct_sin_escolaridad": 19.23289471718967,
+    "log_pob_2015": 4.056409320649918,
+    "n_entidades": 27.0,
+    "conc_entidad_top": 85.63273538489747
+  }
+}
